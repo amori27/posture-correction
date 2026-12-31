@@ -5,10 +5,9 @@ pose engine, config, and utility functions.
 """
 
 import time
-from unittest.mock import MagicMock, patch
+from unittest.mock import MagicMock
 
 import numpy as np
-import pytest
 
 from src.core.angle_calculator import calculate_angle, classify_posture
 from src.core.alert import AlertSystem
